@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chúc Mừng Năm Mới Anh Kiên 🎉</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e0f2f 0%, #2a1b3d 50%, #0f1a44 100%);
+      color: #fff;
+      font-family: 'Quicksand', sans-serif;
+      overflow: hidden;
+    }
+
+    .card-container {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 580px;
+      background: rgba(30, 20, 60, 0.55);
+      backdrop-filter: blur(12px);
+      border-radius: 24px;
+      padding: 50px 40px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255,215,0,0.18);
+      text-align: center;
+      animation: fadeIn 1.8s ease-out;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,215,0,0.12) 0%, transparent 60%);
+      animation: rotate 25s linear infinite;
+      pointer-events: none;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3.8rem;
+      margin: 0.2em 0;
+      color: #ffd700;
+      text-shadow: 0 0 20px rgba(255,215,0,0.7);
+    }
+
+    .subtitle {
+      font-size: 1.4rem;
+      color: #e0c070;
+      margin: 0.8em 0 1.6em;
+      font-weight: 500;
+    }
+
+    .content {
+      font-size: 1.22rem;
+      line-height: 1.8;
+      color: #f0e8ff;
+      margin-bottom: 1.2em;
+    }
+
+    .from {
+      font-size: 1.3rem;
+      color: #ffd700;
+      font-weight: 500;
+      margin: 1em 0 2em;
+      font-style: italic;
+    }
+
+    .highlight {
+      color: #ffd700;
+      font-weight: 600;
+    }
+
+    .english {
+      font-style: italic;
+      color: #d4c0ff;
+      margin-top: 1.2em;
+      display: block;
+    }
+
+    .signature {
+      margin-top: 2em;
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.4rem;
+      color: #ffd700;
+      text-shadow: 0 0 15px rgba(255,215,0,0.5);
+    }
+
+    .footer {
+      margin-top: 2em;
+      font-size: 1.1rem;
+      color: #b89dff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    .sparkle {
+      position: absolute;
+      font-size: 1.4rem;
+      animation: twinkle 4s infinite;
+      pointer-events: none;
+    }
+
+    @keyframes twinkle {
+      0%,100% { opacity: 0.3; transform: scale(0.8); }
+      50%     { opacity: 1; transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card-container">
+  <div class="card">
+    <div class="sparkle" style="top:12%; left:10%; animation-delay:0.4s">✨</div>
+    <div class="sparkle" style="top:18%; right:12%; animation-delay:1.2s">★</div>
+    <div class="sparkle" style="bottom:15%; left:18%; animation-delay:2.1s">✨</div>
+
+    <h1>Chúc Mừng Năm Mới</h1>
+    <div class="subtitle">Anh Kiên 🎆</div>
+
+    <div class="content">
+      Cảm ơn anh đã hướng dẫn em làm chiếc thiệp này.<br><br>
+      
+      Chúc anh năm mới <span class="highlight">mạnh khoẻ</span>, 
+      <span class="highlight">vui vẻ</span> và <span class="highlight">gặp thật nhiều may mắn</span>.<br><br>
+      
+      Em rất ngưỡng mộ kiến thức uyên bác của anh<br>
+      nên thỉnh thoảng anh lại share cho em học hỏi nhé.
+    </div>
+
+    <div class="from">em Giang</div>
+
+    <span class="english">I really enjoy talking with you.</span>
+
+    <div class="signature">Giang</div>
+
+    <div class="footer">Happy New Year 2026! 🌟</div>
+  </div>
+</div>
+
+</body>
+</html>
